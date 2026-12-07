@@ -1,0 +1,15 @@
+{
+  "name": "repopulse",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Evidence-based health reports for JavaScript and TypeScript projects",
+  "workspaces": ["apps/api", "apps/web"],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace @repopulse/api\" \"npm run dev --workspace @repopulse/web\"",
+    "dev:api": "npm run dev --workspace @repopulse/api",
+    "dev:web": "npm run dev --workspace @repopulse/web",
+    "test": "npm run test --workspace @repopulse/api",
+    "typecheck": "npm run typecheck --workspace @repopulse/api"
+  },
+  "devDependencies": { "concurrently": "^9.1.2" }
+}
